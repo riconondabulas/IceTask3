@@ -1,4 +1,4 @@
-package com.example.yourappname
+package com.example.icetask3
 
 import android.os.Bundle
 import android.widget.Button
